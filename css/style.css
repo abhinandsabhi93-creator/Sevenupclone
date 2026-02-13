@@ -1,0 +1,227 @@
+body{
+    margin: 0;
+    font-family: Roboto, Arial;
+}
+
+.header{
+    width: 100%;
+
+    background-color: #0ad5c9;
+    border-bottom: 1px solid white;
+    position: fixed;
+    z-index: 100;
+
+}
+
+.header-nav{
+    height: 115px;
+    display: flex;
+    align-items: center;
+   justify-content: space-between;
+    
+    padding-left: 30px;
+    padding-right: 40px;
+}
+
+.header-nav img{
+    height: 75px;
+}
+
+.nav-links{
+   display: flex;
+   justify-content: flex-end;
+   align-items: center;
+   margin-right: 20px;
+   margin-left: 60px;
+}
+
+
+
+.nav-links ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 10px 15px;
+    font-size: 20px;
+    color: white;
+    
+    font-weight: 700;
+}
+
+.nav-links ul li:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+.social-icons img{
+    height: 30px;
+   
+}
+.social-icons{
+    margin-left: 30px;
+}
+.social-icons:hover{
+    cursor: pointer;
+}
+
+
+.container{
+    position: relative;
+}
+.container img{
+    width: 100%;
+    display: block;
+    padding-top: 115px;
+}
+.text-banner1 {
+    position: absolute;
+    top: 33%;
+    left: 5%;
+    color: white;
+}
+.text-banner-h1{
+    text-transform: uppercase;
+    font-family: 'korolev-rounded';
+    font-size: 5.2vw;
+    font-weight: 800;
+    line-height: 74px;
+    margin-bottom: 32px;
+}
+.button-banner1 {
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 10px 43px;
+    font-size: 0.9rem;
+    font-family: 'korolev';
+    color: #ffff;
+    text-decoration: none;
+}
+.container-2{
+    position: relative;
+}
+
+.text-banner3 {
+    position: absolute;
+    top: 40%;
+    color: white;
+    width: 100%;
+    text-align: center;
+}
+.recipes-text-data {
+    width: 45%;
+    margin: auto;
+    background-color: rgba(10, 91, 43, 0.8);
+    border-radius: 100px;
+    padding: 10px 0 43px 0;
+}
+.text-banner-h3 {
+    text-transform: uppercase;
+    font-family: 'korolev';
+}
+.text-p {
+    margin-bottom: 20px;
+    font-family: 'korolev';
+    font-size: 18px;
+    line-height: 2.8vh;
+    padding: 6px 25px;
+}
+.button-banner3 {
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 7px 36px;
+    font-size: 15px;
+    color: white;
+    font-size: 19px;
+    font-family: 'korolev';
+    text-decoration: none;
+}
+.container-3{
+    position: relative;
+}
+.text-banner{
+     position: absolute;
+    top: 40%;
+    color: white;
+    width: 100%;
+    text-align: center;
+
+}
+.recipes-data{
+     width: 45%;
+    margin: auto;
+    background-color: rgba(10, 91, 43, 0.8);
+    border-radius: 100px;
+    padding: 10px 0 43px 0;
+
+}
+.text-banner-h1{
+    text-transform: uppercase;
+}
+.text-p1{
+    margin-bottom: 20px;
+    font-family: 'korolev';
+    font-size: 18px;
+    line-height: 2.8vh;
+    padding: 6px 25px; 
+
+}
+.button-banner2{
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 7px 36px;
+    font-size: 15px;
+    color: white;
+    font-size: 19px;
+    font-family: 'korolev';
+    text-decoration: none;
+}
+footer {
+    background-size: cover;
+}
+footer{
+        position: relative;
+    z-index: 100;
+    background: #3e3e3e;
+    
+}
+footer {
+    padding: 0 15px 48px;
+    font-size: 12px;
+}
+footer .footer-box {
+    margin-left: auto;
+    margin-right: auto;
+
+    padding: 15px;
+    max-width: 1068px;
+    text-align: center;
+}
+footer nav ul {
+    margin: 0 0 12px;
+    padding: 0;
+}
+nav ul {
+    list-style: none;
+}
+footer nav li {
+    padding: 0 13px;
+}
+nav li {
+    display: inline-block;
+}
+nav ul li{
+    color: white;
+}
+nav ul li:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+footer p {
+    color: #ffff;
+    padding-top: 9px;
+    font-size: 11px;
+}
+p {
+    margin: 0 0 10px;
+}
